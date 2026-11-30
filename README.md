@@ -9,6 +9,10 @@
 <br />
 
 ###
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+###
+
+###
 
 <p align="center">Hi! 👋 My name is German and I am the coolest 😎 backend developer.</p>
 
