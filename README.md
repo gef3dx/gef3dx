@@ -21,4 +21,6 @@
 
 [![Моя статистика GitHub](https://github-readme-stats.vercel.app/api?username=gef3dx&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=gef3dx&layout=compact&theme=radical)](https://github.com/stats-organization/github-stats-extended)
+
 
