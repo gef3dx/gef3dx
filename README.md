@@ -19,22 +19,6 @@
 ###
 <img src="https://github.com/gef3dx/gef3dx/blob/main/git.svg" align="center" />
 
-<div align="center">
-  <a href="https://wa.me/79604018811" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
-  <a href="https://t.me/ossetia_tech" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
-  </a>
-  <a href="https://instagram.com/ossetia.tech/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="mailto://gef3dx@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <a href="https://paypal.me/gef3dx?country.x=RU&locale.x=ru_RU" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/paypal/default.svg" width="52" height="40" alt="paypal logo"  />
-  </a>
-</div>
+[![Моя статистика GitHub](https://github-readme-stats.vercel.app/api?username=gef3dxЙМ&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 
 
