@@ -33,16 +33,4 @@
   </a>
 </div>
 
-###
-
-<div align="center">
- <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=gef3dx" alt="GitHub Streak" /></a>
-</div>
-
-###
-
-<div align="center">
-  <img height="200" src="https://res.cloudinary.com/wagon/image/upload/v1/cache/24459335b1f2d2b1b0944f222a18fe21.png"  />
-</div>
-
 
